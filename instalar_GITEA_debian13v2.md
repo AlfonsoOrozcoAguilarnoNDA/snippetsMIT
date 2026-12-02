@@ -181,7 +181,9 @@ En caso que necesites usarlo en intranet,
 ```bash
 sudo nano /etc/gitea/app.ini
 ```
+
 Usa tu propia IP
+```ini
 
 [server]
 PROTOCOL = http
@@ -190,6 +192,8 @@ HTTP_ADDR = 0.0.0.0
 HTTP_PORT = 3000
 ROOT_URL = http://192.168.15.246:3000/
 SSH_DOMAIN = 192.168.15.246
+```
+
 
 ```bash
 sudo systemctl restart gitea
