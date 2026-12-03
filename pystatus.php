@@ -951,7 +951,7 @@ $secciones = [
             <footer class="py-4 bg-light mt-auto">
                 <div class="container-fluid px-4">
                     <div class="d-flex align-items-center justify-content-between small">
-                        <div class="text-muted">Copyright &copy; prsoluciones.lat</div>
+                        <div class="text-muted">Copyright &copy;</div>
                         <div class="text-muted">Desarrollador Alfonso Orozco</div>
                         <div>
                             <a href="#">Privacy Policy</a>
