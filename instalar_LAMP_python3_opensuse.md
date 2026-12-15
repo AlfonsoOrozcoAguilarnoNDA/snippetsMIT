@@ -1,4 +1,4 @@
-![Logo de Vibe Coding México](opensuse1.png)
+![Logo de Vibe Coding México](opensuse2.png)
 
 [![PHP Version](https://img.shields.io/badge/php-%3E%3D8.0-8892bf.svg)](https://www.php.net/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
