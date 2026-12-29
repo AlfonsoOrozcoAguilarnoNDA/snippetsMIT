@@ -1086,16 +1086,6 @@ systemctl daemon-reload
 
 ---
 
-## 🧪 Notas del Autor
-
-Este repositorio es parte de los experimentos documentados en **[vibecodingmexico.com](https://vibecodingmexico.com)**.
-
-El código aquí publicado fue generado con asistencia de LLMs — se documenta cuál modelo generó qué y en qué fecha, porque eso es parte del experimento. Los modelos cambian. Los resultados de hoy no garantizan los resultados de mañana. Por eso se fecha todo.
-
-Mi nombre es **Alfonso Orozco Aguilar**, mexicano, programador desde 1991.
-
----
-
 ## ⚖️ Licencia
 
 Este repositorio se distribuye bajo licencia **MIT**.
@@ -1105,6 +1095,11 @@ El código es tuyo para usar, copiar, modificar y distribuir. La única condici�
 ---
 
 ## ✍️ Acerca del Autor
+
+Mi nombre es **Alfonso Orozco Aguilar**, mexicano, programador desde 1991.
+Actualizado a Diciembre 2026
+
+
 
 - **Sitio Web:** [vibecodingmexico.com](https://vibecodingmexico.com)
 - **Facebook:** [Perfil de Alfonso Orozco Aguilar](https://www.facebook.com/alfonso.orozcoaguilar)
