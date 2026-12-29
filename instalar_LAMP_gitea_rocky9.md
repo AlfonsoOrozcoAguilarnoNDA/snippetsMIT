@@ -732,7 +732,7 @@ La única condición es mantener el aviso de copyright en las copias sustanciale
 
 ## ✍️ Acerca del Autor
 
-Este repositorio es parte de los experimentos documentados en
+Este repositorio NO es parte de los experimentos documentados en
 **[vibecodingmexico.com](https://vibecodingmexico.com)**.
 
 Mi nombre es **Alfonso Orozco Aguilar**, mexicano, programador desde 1991.
