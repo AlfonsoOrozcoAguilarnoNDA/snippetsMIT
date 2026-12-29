@@ -14,6 +14,7 @@ En mis manuales y en mi práctica recomiendo **Debian**: es estable, predecible 
 Aquí se usa **openSUSE Leap 16 (x86_64) en Vultr** por una **necesidad de la operación**: ya existen servidores con versiones anteriores de openSUSE y el equipo que los mantiene los conoce. Mantener la misma familia de distribución reduce errores y curva de aprendizaje.
 
 > **Regla práctica:** el mejor sistema operativo para un servidor es el que tu equipo sabe operar sin romperlo. Si empiezas de cero, usa Debian. Si ya tienes una flota openSUSE, sigue en openSUSE.
+> **Regla 2:** Es probable que si usas openSUSE sea por compatibilidad con servicios de viciDial, lo que es mas común en call centers, Por eso menciono Call centers
 
 ---
 
@@ -78,10 +79,8 @@ Por eso el manual:
 
 ## 🧪 Notas del Autor
 
-Este repositorio es parte de los experimentos documentados en
+Este repositorio NO es parte de los experimentos documentados en
 **[vibecodingmexico.com](https://vibecodingmexico.com)**.
-
-El código aquí publicado fue generado con asistencia de LLMs: se documenta cuál modelo generó qué y en qué fecha, porque eso es parte del experimento. Los modelos cambian. Los resultados de hoy no garantizan los resultados de mañana. Por eso se fecha todo.
 
 Mi nombre es **Alfonso Orozco Aguilar**, mexicano, programador desde 1991.
 
