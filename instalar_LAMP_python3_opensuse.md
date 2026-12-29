@@ -705,15 +705,6 @@ ausearch -m avc -ts recent    # ver qué negó SELinux
 - Sustituye `usuario_app` y `TuContraseñaSegura123!` por credenciales propias y seguras.
 - Nunca expongas credenciales de base de datos en repositorios públicos. Usa variables de entorno o archivos `.env` excluidos del control de versiones.
 
-## 🧪 Notas del Autor
-
-Este repositorio es parte de los experimentos documentados en
-**[vibecodingmexico.com](https://vibecodingmexico.com)**.
-
-El código aquí publicado fue generado con asistencia de LLMs: se documenta cuál modelo generó qué y en qué fecha, porque eso es parte del experimento. Los modelos cambian. Los resultados de hoy no garantizan los resultados de mañana. Por eso se fecha todo.
-
-Mi nombre es **Alfonso Orozco Aguilar**, mexicano, programador desde 1991.
-
 ---
 
 ## ⚖️ Licencia
@@ -729,5 +720,8 @@ revisa el repositorio **SnippetsLGPL**.
 ---
 
 ## ✍️ Acerca del Autor
+
+Mi nombre es **Alfonso Orozco Aguilar**, mexicano, programador desde 1991.
+
 * **Sitio Web:** [vibecodingmexico.com](https://vibecodingmexico.com)
 * **Facebook:** [Perfil de Alfonso Orozco Aguilar](https://www.facebook.com/alfonso.orozcoaguilar)
